@@ -1,0 +1,29 @@
+[
+  {
+    "id": "OUT-1024",
+    "district": "North Grid",
+    "feeder": "NG-14",
+    "affectedCustomers": 1280,
+    "severity": "high",
+    "cause": "Transformer overload after peak demand spike",
+    "status": "investigating"
+  },
+  {
+    "id": "OUT-2048",
+    "district": "Harbor District",
+    "feeder": "HD-03",
+    "affectedCustomers": 410,
+    "severity": "medium",
+    "cause": "Underground cable fault",
+    "status": "restoring"
+  },
+  {
+    "id": "OUT-4096",
+    "district": "East Medical Zone",
+    "feeder": "EM-07",
+    "affectedCustomers": 220,
+    "severity": "critical",
+    "cause": "Substation relay trip near hospital corridor",
+    "status": "reported"
+  }
+]

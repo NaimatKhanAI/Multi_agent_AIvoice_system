@@ -1,0 +1,14 @@
+.next
+node_modules
+.venv
+dist
+.env
+.env.local
+coverage
+*.log
+tmp
+uploads
+docker-data
+tsconfig.tsbuildinfo
+voices/*.onnx
+voices/*.json

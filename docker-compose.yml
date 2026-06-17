@@ -1,0 +1,28 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      NEXT_PUBLIC_APP_NAME: "CivicVoice AI"
+      LLM_PROVIDER: "openai"
+      OPENAI_API_KEY: "${OPENAI_API_KEY:-}"
+      OPENAI_MODEL: "gpt-5.4-mini"
+      SEARXNG_URL: "http://searxng:8080/search"
+      MYSQL_HOST: "host.docker.internal"
+      MYSQL_PORT: "3306"
+      MYSQL_USER: "root"
+      MYSQL_PASSWORD: ""
+      MYSQL_DATABASE: "civicvoice"
+      CHROMA_URL: "http://chroma:8000"
+      ENABLE_CHROMA: "false"
+      ENABLE_WEB_SEARCH: "false"
+      WHISPER_COMMAND: "whisper"
+      WHISPER_MODEL: "base"
+      PIPER_COMMAND: "piper"
+      PIPER_VOICE_PATH: "/voices/en_US-lessac-medium.onnx"
+      ENABLE_LOCAL_VOICE_FALLBACK: "true"
+    volumes:
+      - ./voices:/voices:ro
